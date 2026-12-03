@@ -181,7 +181,7 @@ const DriverDetail = ({ driver }: { driver: DriverDetailData }) => {
           />
           <StatCard
             icon={Car}
-            label="Coche asignado"
+            label="Vehículo asignado"
             value={car ? `${car.make} ${car.model}` : 'Sin asignar'}
             hint={car?.plate}
             chipClassName="bg-terciary-50 text-terciary-500"
@@ -352,12 +352,12 @@ const DriverDetail = ({ driver }: { driver: DriverDetailData }) => {
 
       <section className="flex flex-col gap-3" aria-labelledby="car-title">
         <SectionTitle>
-          <span id="car-title">Coche asignado</span>
+          <span id="car-title">Vehículo asignado</span>
         </SectionTitle>
         {car ? (
           <Link
-            href={`/coches/${encodeURIComponent(car.id)}`}
-            aria-label={`Ver el coche ${car.make} ${car.model}`}
+            href={`/vehiculos/${encodeURIComponent(car.id)}`}
+            aria-label={`Ver el vehículo ${car.make} ${car.model}`}
             className="border-surface-600/70 hover:bg-surface-400/60 focus-visible:ring-primary-700 group flex items-center gap-4 rounded-xl border bg-white p-3 shadow-[0_1px_3px_rgba(0,0,0,0.06)] transition-colors outline-none focus-visible:ring-2"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -374,12 +374,12 @@ const DriverDetail = ({ driver }: { driver: DriverDetailData }) => {
               <p className="typo-sm-text font-numbers text-carbon-300">{car.plate}</p>
             </div>
             <span className="typo-label text-primary-800 flex items-center gap-1 group-hover:underline">
-              Ver coche <ChevronRight className="size-3.5" aria-hidden />
+              Ver vehículo <ChevronRight className="size-3.5" aria-hidden />
             </span>
           </Link>
         ) : (
           <p className="typo-sm-text text-carbon-300 border-surface-700/60 rounded-lg border-2 border-dashed px-4 py-6 text-center">
-            Sin coche asignado.
+            Sin vehículo asignado.
           </p>
         )}
       </section>
