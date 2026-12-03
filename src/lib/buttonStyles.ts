@@ -9,7 +9,7 @@ const BASE = 'typo-bold-text inline-flex min-h-10 cursor-pointer items-center ju
 
 export const BUTTON_ICON_CLASS = '!size-5';
 
-/** Main call to action (Agregar coche, Agregar socio, Agregar modelo, Editar). */
+/** Main call to action (Agregar vehículo, Agregar socio, Agregar modelo, Editar). */
 export const primaryButton = (className?: string) =>
   cn(BASE, 'bg-terciary-500 hover:bg-primary-700 text-primary-100 hover:shadow-sm', className);
 
