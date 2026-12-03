@@ -9,7 +9,7 @@ import { getCookiesServer } from '@/utils/cookies/server';
  * Vehicle settings: brand/model catalog and insurers. The backend only lets the owner manage the catalog, and the
  * navigation entry is owner-only too.
  */
-const ConfiguracionCochesPage = async ({ searchParams }: { searchParams: Promise<{ tab?: string }> }) => {
+const ConfiguracionVehiculosPage = async ({ searchParams }: { searchParams: Promise<{ tab?: string }> }) => {
   await requireRole([Role.OWNER]);
 
   const { tab } = await searchParams;
@@ -21,4 +21,4 @@ const ConfiguracionCochesPage = async ({ searchParams }: { searchParams: Promise
   return <VehicleSettingsView groups={groups} insurances={insurances} initialTab={initialTab} />;
 };
 
-export default ConfiguracionCochesPage;
+export default ConfiguracionVehiculosPage;

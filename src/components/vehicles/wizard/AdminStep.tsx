@@ -148,7 +148,7 @@ const AdminStep = ({ form, catalogs }: AdminStepProps) => {
       <StepCard title="Financiamiento">
         <ToggleRow
           id="liquidated"
-          label="¿El coche ya está liquidado?"
+          label="¿El vehículo ya está liquidado?"
           checked={liquidated}
           onChange={handleLiquidatedChange}
           yesLabel="Sí"

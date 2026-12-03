@@ -215,13 +215,13 @@ const VehicleWizard = (props: VehicleWizardProps) => {
 
     if (tasksRef.current.every((task) => task.status === 'done')) {
       if (isCreate) {
-        ToastService.success('Coche creado', `${folioRef.current} se registró correctamente.`);
+        ToastService.success('Vehículo creado', `${folioRef.current} se registró correctamente.`);
         setProgressOpen(false);
         setStepIndex(steps.indexOf('documents'));
       } else {
-        ToastService.success('Cambios guardados', 'El coche se actualizó correctamente.');
+        ToastService.success('Cambios guardados', 'El vehículo se actualizó correctamente.');
         setProgressOpen(false);
-        router.push(`/coches/${encodeURIComponent(vehicle!.id)}`);
+        router.push(`/vehiculos/${encodeURIComponent(vehicle!.id)}`);
         router.refresh();
       }
     }
@@ -258,7 +258,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
 
   const createCarTask = (): SaveTask => ({
     key: 'car',
-    label: 'Crear coche',
+    label: 'Crear vehículo',
     status: 'pending',
     run: async () => {
       const values = form.getValues();
@@ -318,7 +318,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
     if (Object.keys(payload).length > 0) {
       tasks.push({
         key: 'car',
-        label: 'Guardar datos del coche',
+        label: 'Guardar datos del vehículo',
         status: 'pending',
         run: async () => {
           await vehicleService.updateVehicle(vehicle!.id, payload);
@@ -378,7 +378,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
   const primaryAction = () => {
     if (isEdit) return void startEdit();
     if (stepId === 'summary') return void startCreate();
-    if (stepId === 'documents') return void router.push('/coches');
+    if (stepId === 'documents') return void router.push('/vehiculos');
     void goNext();
   };
 
@@ -391,10 +391,10 @@ const VehicleWizard = (props: VehicleWizardProps) => {
           <ShieldAlert className="text-warning-700 size-10" aria-hidden />
           <p className="typo-subtitle text-carbon-500">Sin permiso</p>
           <p className="typo-sm-text text-carbon-300">
-            Solo propietarios y administradores pueden {isEdit ? 'editar' : 'registrar'} coches.
+            Solo propietarios y administradores pueden {isEdit ? 'editar' : 'registrar'} vehículos.
           </p>
           <Button asChild className="cursor-pointer">
-            <Link href="/coches">Volver al listado</Link>
+            <Link href="/vehiculos">Volver al listado</Link>
           </Button>
         </CardContent>
       </Card>
@@ -402,8 +402,8 @@ const VehicleWizard = (props: VehicleWizardProps) => {
   }
 
   const values = form.watch();
-  const title = isEdit ? 'Editar coche' : 'Agregar coche';
-  const crumb = isEdit ? getVehicleTitle(vehicle!) : 'Agregar coche';
+  const title = isEdit ? 'Editar vehículo' : 'Agregar vehículo';
+  const crumb = isEdit ? getVehicleTitle(vehicle!) : 'Agregar vehículo';
   const isDocumentsStep = stepId === 'documents';
   const missingDocuments = requiredDocumentTypes(values.isFinancedLiquidated).filter((type) => !storedDocuments[type]);
 
@@ -411,23 +411,23 @@ const VehicleWizard = (props: VehicleWizardProps) => {
   const leaveWithoutAllDocuments = () => {
     ToastService.info(
       'Documentación pendiente',
-      `Faltan ${missingDocuments.length} ${missingDocuments.length === 1 ? 'documento' : 'documentos'}. Mientras falten no podrás cambiar el estado del coche; cárgalos desde su detalle o su edición.`,
+      `Faltan ${missingDocuments.length} ${missingDocuments.length === 1 ? 'documento' : 'documentos'}. Mientras falten no podrás cambiar el estado del vehículo; cárgalos desde su detalle o su edición.`,
     );
-    router.push('/coches');
+    router.push('/vehiculos');
   };
 
   return (
     <div ref={topRef} className="mx-auto flex max-w-[920px] scroll-mt-6 flex-col gap-6">
       <header className="flex flex-col gap-3">
         <nav aria-label="Ruta de navegación" className="typo-sm-text text-carbon-300 flex items-center gap-1.5">
-          <Link href="/coches" className="hover:text-primary-800 hover:underline">
-            Coches
+          <Link href="/vehiculos" className="hover:text-primary-800 hover:underline">
+            Vehículos
           </Link>
           <ChevronRight className="size-3.5" aria-hidden />
           {isEdit && (
             <>
               <Link
-                href={`/coches/${encodeURIComponent(vehicle!.id)}`}
+                href={`/vehiculos/${encodeURIComponent(vehicle!.id)}`}
                 className="hover:text-primary-800 hover:underline"
               >
                 {crumb}
@@ -509,7 +509,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
           <footer className="flex items-center justify-between gap-3">
             {isEdit || stepIndex === 0 ? (
               <Button asChild variant="outline" className="cursor-pointer">
-                <Link href={isEdit ? `/coches/${encodeURIComponent(vehicle!.id)}` : '/coches'}>Cancelar</Link>
+                <Link href={isEdit ? `/vehiculos/${encodeURIComponent(vehicle!.id)}` : '/vehiculos'}>Cancelar</Link>
               </Button>
             ) : isDocumentsStep ? (
               <Button type="button" variant="outline" onClick={leaveWithoutAllDocuments} className="cursor-pointer">
@@ -543,7 +543,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
                 disabled={isSaving || folioState.status !== 'ready'}
                 className="bg-success-500 hover:bg-success-700 cursor-pointer text-white"
               >
-                Crear coche
+                Crear vehículo
               </Button>
             ) : isDocumentsStep ? (
               <Button
@@ -572,7 +572,7 @@ const VehicleWizard = (props: VehicleWizardProps) => {
 
       <SaveProgressDialog
         open={progressOpen}
-        title={isEdit ? 'Guardando cambios' : 'Creando coche'}
+        title={isEdit ? 'Guardando cambios' : 'Creando vehículo'}
         tasks={taskViews}
         isRunning={isSaving}
         continueLabel={isEdit ? 'Cerrar' : 'Continuar a documentos'}

@@ -85,7 +85,7 @@ const IdentityStep = ({
           <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
           <p>
             El folio interno <strong>no se captura aquí</strong>: se genera automáticamente al final, con los datos del
-            socio y del coche.
+            socio y del vehículo.
           </p>
         </div>
       )}

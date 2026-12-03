@@ -1,6 +1,6 @@
 import { Container } from '@/components/common';
 
-export default function CochesLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function VehiculosLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <Container>
       <div className="min-w-0">{children}</div>

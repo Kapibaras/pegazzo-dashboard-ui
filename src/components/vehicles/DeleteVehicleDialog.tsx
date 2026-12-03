@@ -40,8 +40,8 @@ const DeleteVehicleDialog = ({ open, onOpenChange, vehicleId, vehicleName }: Del
     }
 
     onOpenChange(false);
-    ToastService.success('Coche eliminado', `${vehicleName} se eliminó correctamente.`);
-    router.push('/coches?archived=true');
+    ToastService.success('Vehículo eliminado', `${vehicleName} se eliminó correctamente.`);
+    router.push('/vehiculos?archived=true');
   };
 
   return (
@@ -52,12 +52,12 @@ const DeleteVehicleDialog = ({ open, onOpenChange, vehicleId, vehicleName }: Del
             <Trash2 className="text-error-700 size-5" aria-hidden />
           </div>
           <AlertDialogTitle className="typo-subtitle text-carbon-500">
-            ¿Eliminar coche definitivamente?
+            ¿Eliminar vehículo definitivamente?
           </AlertDialogTitle>
           <AlertDialogDescription className="typo-text text-carbon-300">
             Se eliminará <span className="font-semibold">{vehicleName}</span> junto con sus documentos e imágenes. Si el
-            coche tiene historial (contratos, transacciones o eventos) se conservará su registro interno. Esta acción no
-            se puede deshacer.
+            vehículo tiene historial (contratos, transacciones o eventos) se conservará su registro interno. Esta acción
+            no se puede deshacer.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>
