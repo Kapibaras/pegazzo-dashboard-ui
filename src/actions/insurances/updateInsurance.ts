@@ -12,7 +12,7 @@ export default async function updateInsurance(id: number, data: InsuranceUpdate)
   return serverAction(async () => {
     const cookies = await getCookiesServer();
     const result = await new VehicleService(new ScopedAPIClient(cookies)).updateInsurance(id, data);
-    revalidatePath('/configuracion/coches');
+    revalidatePath('/configuracion/vehiculos');
     return { success: true as const, data: result };
   }, toActionError);
 }
