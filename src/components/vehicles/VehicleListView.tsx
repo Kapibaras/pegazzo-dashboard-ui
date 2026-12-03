@@ -93,7 +93,7 @@ const VehicleListView = ({ initialState }: VehicleListViewProps) => {
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="space-y-1">
-          <h1 className="typo-title text-carbon-500">Coches</h1>
+          <h1 className="typo-title text-carbon-500">Vehículos</h1>
           <p className="typo-text text-carbon-300" aria-live="polite">
             {pagination ? subtitle : ' '}
           </p>
@@ -120,7 +120,7 @@ const VehicleListView = ({ initialState }: VehicleListViewProps) => {
 
           {user.role === Role.OWNER && (
             <Button asChild variant="outline" className={outlineButton()}>
-              <Link href="/configuracion/coches">
+              <Link href="/configuracion/vehiculos">
                 <Settings className={BUTTON_ICON_CLASS} aria-hidden /> Configuración
               </Link>
             </Button>
@@ -128,8 +128,8 @@ const VehicleListView = ({ initialState }: VehicleListViewProps) => {
 
           {canCreate && (
             <Button asChild className={primaryButton()}>
-              <Link href="/coches/nuevo">
-                <PlusCircle className={BUTTON_ICON_CLASS} aria-hidden /> Agregar coche
+              <Link href="/vehiculos/nuevo">
+                <PlusCircle className={BUTTON_ICON_CLASS} aria-hidden /> Agregar vehículo
               </Link>
             </Button>
           )}
@@ -179,7 +179,7 @@ const VehicleListView = ({ initialState }: VehicleListViewProps) => {
                 total={pagination.total}
                 limit={limit}
                 limitOptions={VEHICLE_LIMIT_OPTIONS}
-                noun="coches"
+                noun="vehículos"
                 onPageChange={setPage}
                 onLimitChange={setLimit}
                 isLoading={isLoading}

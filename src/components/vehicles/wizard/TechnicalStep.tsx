@@ -20,7 +20,7 @@ const TechnicalStep = ({ form, photos, onPhotosChange }: TechnicalStepProps) => 
     <div className="flex flex-col gap-5">
       <StepCard
         title="Datos técnicos"
-        description="Estos datos se contrastarán con los documentos del coche: captúralos con cuidado."
+        description="Estos datos se contrastarán con los documentos del vehículo: captúralos con cuidado."
       >
         <FieldGrid>
           <TextField control={control} name="vin" label="VIN" placeholder="17 caracteres" maxLength={17} mono />
@@ -51,7 +51,7 @@ const TechnicalStep = ({ form, photos, onPhotosChange }: TechnicalStepProps) => 
 
       <StepCard
         title="Fotos del vehículo"
-        description={`Hasta ${MAX_VEHICLE_PHOTOS} fotos. Se suben al crear el coche.`}
+        description={`Hasta ${MAX_VEHICLE_PHOTOS} fotos. Se suben al crear el vehículo.`}
       >
         <ImageUpload
           label="Fotos"
