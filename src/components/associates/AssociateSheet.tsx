@@ -93,7 +93,7 @@ const AssociateSheet = ({ associateId, onClose }: AssociateSheetProps) => {
           <SheetHeader className="shrink-0">
             <SheetTitle className="typo-subtitle text-carbon-500 mb-4">Detalle de Socio</SheetTitle>
             <SheetDescription className="typo-text text-carbon-300">
-              Datos de contacto y coches asociados.
+              Datos de contacto y vehículos asociados.
             </SheetDescription>
           </SheetHeader>
 
@@ -127,7 +127,7 @@ const AssociateSheet = ({ associateId, onClose }: AssociateSheetProps) => {
                         )}
                       >
                         <CarFront className="size-3.5" aria-hidden />
-                        {cars.length} {cars.length === 1 ? 'coche' : 'coches'}
+                        {cars.length} {cars.length === 1 ? 'vehículo' : 'vehículos'}
                       </Badge>
                     </div>
                   </div>
@@ -152,13 +152,13 @@ const AssociateSheet = ({ associateId, onClose }: AssociateSheetProps) => {
 
                 {/* ── Linked cars ───────────────────────────────────────────────────── */}
                 <div className="mx-4">
-                  <p className="typo-overline text-carbon-300 mb-2 px-1">Coches asociados ({cars.length})</p>
+                  <p className="typo-overline text-carbon-300 mb-2 px-1">Vehículos asociados ({cars.length})</p>
                   {hasCars ? (
                     <ul className="border-surface-700/20 divide-surface-700/15 divide-y overflow-hidden rounded-xl border bg-white">
                       {cars.map((car) => (
                         <li key={car.id}>
                           <Link
-                            href={`/coches/${encodeURIComponent(car.id)}`}
+                            href={`/vehiculos/${encodeURIComponent(car.id)}`}
                             className="group hover:bg-primary-50/70 flex items-center gap-3 px-3 py-3 transition-colors"
                           >
                             <div className="bg-surface-600/60 size-12 shrink-0 overflow-hidden rounded-md">
@@ -189,7 +189,7 @@ const AssociateSheet = ({ associateId, onClose }: AssociateSheetProps) => {
                     </ul>
                   ) : (
                     <div className="border-surface-700/30 text-carbon-300 typo-sm-text rounded-xl border border-dashed px-4 py-6 text-center">
-                      Este socio todavía no tiene coches asociados.
+                      Este socio todavía no tiene vehículos asociados.
                     </div>
                   )}
                 </div>
@@ -200,7 +200,7 @@ const AssociateSheet = ({ associateId, onClose }: AssociateSheetProps) => {
                 {hasCars && (
                   <p className="typo-sm-text text-carbon-300 mb-3 flex items-start gap-2">
                     <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-                    Para eliminarlo, primero cambia el socio en sus coches.
+                    Para eliminarlo, primero cambia el socio en sus vehículos.
                   </p>
                 )}
                 <div className="flex gap-3">
