@@ -7,11 +7,19 @@ import NavContent from './NavContent';
 import { ROUTES_WITH_ICONS } from '@/data/navigation';
 import NavFooter from './NavFooter';
 import { useUser } from '@/contexts/UserProvider';
+import { usePathname } from 'next/navigation';
+import { useEffect } from 'react';
 
 const NavSidebar = () => {
-  const { toggleSidebar, state } = useSidebar();
+  const { toggleSidebar, state, isMobile, setOpenMobile } = useSidebar();
   const { user } = useUser();
-  const isExpanded = state === 'expanded';
+  const pathname = usePathname();
+  // The off-canvas panel is always full width, whatever the persisted desktop state is.
+  const isExpanded = isMobile || state === 'expanded';
+
+  useEffect(() => {
+    setOpenMobile(false);
+  }, [pathname, setOpenMobile]);
 
   return (
     <Sidebar collapsible="icon" className="shadow-[6px_0_13px_2px_rgba(0,0,0,0.16)]">
