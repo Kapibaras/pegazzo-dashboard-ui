@@ -25,7 +25,7 @@ const toPositiveInt = (value: string | undefined): number | undefined => {
  * Server Component: reads the URL query (shareable state) and hands a sanitized initial state to the client view,
  * which then fetches and keeps the URL in sync (same approach as `balance/transacciones`).
  */
-const CochesPage = async ({ searchParams }: Props) => {
+const VehiculosPage = async ({ searchParams }: Props) => {
   const params = await searchParams;
   const initialState: Partial<VehicleListState> = {};
 
@@ -44,4 +44,4 @@ const CochesPage = async ({ searchParams }: Props) => {
   return <VehicleListView initialState={initialState} />;
 };
 
-export default CochesPage;
+export default VehiculosPage;

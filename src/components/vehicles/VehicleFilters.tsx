@@ -74,7 +74,7 @@ const VehicleFilters = ({
           value={draft}
           onChange={(event) => setDraft(event.target.value)}
           placeholder="Buscar por marca, modelo o id…"
-          aria-label="Buscar coches"
+          aria-label="Buscar vehículos"
           className={searchFieldClass({ className: 'pr-10' })}
         />
         {draft && (
@@ -113,7 +113,7 @@ const VehicleFilters = ({
       </Select>
 
       <Select value={hasKnownSort ? sortValue : undefined} onValueChange={handleSort}>
-        <SelectTrigger size="sm" aria-label="Ordenar coches" className={TRIGGER_CLASSES}>
+        <SelectTrigger size="sm" aria-label="Ordenar vehículos" className={TRIGGER_CLASSES}>
           <ArrowUpDown className="size-4" aria-hidden />
           <span className="text-primary-700/80">Ordenar:</span>
           <SelectValue placeholder="Recientes" />
@@ -144,7 +144,7 @@ const VehicleFilters = ({
           <label className="flex cursor-pointer items-center justify-between gap-4">
             <span className="flex flex-col">
               <span className="typo-label text-carbon-500">Ver archivados</span>
-              <span className="typo-caption text-carbon-300">Muestra solo los coches archivados.</span>
+              <span className="typo-caption text-carbon-300">Muestra solo los vehículos archivados.</span>
             </span>
             <Switch checked={archived} onCheckedChange={onArchivedChange} aria-label="Ver archivados" />
           </label>

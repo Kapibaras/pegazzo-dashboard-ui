@@ -23,7 +23,7 @@ const toPositiveInt = (value: string | undefined): number | undefined => {
 
 /**
  * Server Component: reads the URL query (shareable state) and hands a sanitized initial state to the client view,
- * which then fetches and keeps the URL in sync (same approach as `coches`).
+ * which then fetches and keeps the URL in sync (same approach as `vehiculos`).
  */
 const ConductoresPage = async ({ searchParams }: Props) => {
   const params = await searchParams;

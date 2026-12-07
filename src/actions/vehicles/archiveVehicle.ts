@@ -12,8 +12,8 @@ export default async function archiveVehicle(id: string) {
     const cookies = await getCookiesServer();
     const service = new VehicleService(new ScopedAPIClient(cookies));
     const result = await service.archiveVehicle(id);
-    revalidatePath('/coches');
-    revalidatePath(`/coches/${id}`);
+    revalidatePath('/vehiculos');
+    revalidatePath(`/vehiculos/${id}`);
     return { success: true as const, data: result };
   }, toActionError);
 }

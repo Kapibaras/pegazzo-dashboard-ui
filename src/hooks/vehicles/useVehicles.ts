@@ -35,7 +35,7 @@ export const DEFAULT_VEHICLE_LIST_STATE: VehicleListState = {
   archived: false,
 };
 
-/** Serializes the list state to the shareable URL query (`/coches?status=ACTIVE&sort_by=plate...`), omitting defaults. */
+/** Serializes the list state to the shareable URL query (`/vehiculos?status=ACTIVE&sort_by=plate...`), omitting defaults. */
 export const buildVehicleQuery = (state: VehicleListState): string => {
   const params = new URLSearchParams();
   const defaults = DEFAULT_VEHICLE_LIST_STATE;
@@ -43,7 +43,8 @@ export const buildVehicleQuery = (state: VehicleListState): string => {
   if (state.status) params.set('status', state.status);
   if (state.search.trim()) params.set('search', state.search.trim());
   if (state.sortBy !== defaults.sortBy) params.set('sort_by', state.sortBy);
-  if (state.sortOrder !== defaults.sortOrder || state.sortBy !== defaults.sortBy) params.set('sort_order', state.sortOrder);
+  if (state.sortOrder !== defaults.sortOrder || state.sortBy !== defaults.sortBy)
+    params.set('sort_order', state.sortOrder);
   if (state.archived) params.set('archived', 'true');
   if (state.limit !== defaults.limit) params.set('limit', String(state.limit));
   if (state.page !== defaults.page) params.set('page', String(state.page));
@@ -93,7 +94,7 @@ const useVehicles = (initial: Partial<VehicleListState> = {}) => {
     } catch (err) {
       if (controller.signal.aborted) return;
 
-      const apiError = normalizeApiError(err, 'Error al cargar los coches.');
+      const apiError = normalizeApiError(err, 'Error al cargar los vehículos.');
       if (apiError.status === 401) {
         await handleApiErrorRef.current({ status: 401, detail: apiError.detail });
         return;

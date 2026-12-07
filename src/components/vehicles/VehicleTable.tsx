@@ -44,7 +44,7 @@ const VehicleTable = ({ vehicles, archived = false, isLoading = false, onChanged
         <TableBody>
           {vehicles.map((vehicle) => {
             const title = getVehicleTitle(vehicle);
-            const detailUrl = `/coches/${encodeURIComponent(vehicle.id)}`;
+            const detailUrl = `/vehiculos/${encodeURIComponent(vehicle.id)}`;
             return (
               <TableRow
                 key={vehicle.id}

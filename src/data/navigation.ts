@@ -25,9 +25,9 @@ const ROUTES_WITH_ICONS = [
     allowed: [Role.ADMIN],
   },
   {
-    title: 'Coches',
+    title: 'Vehículos',
     icon: CarFront,
-    url: '/coches',
+    url: '/vehiculos',
     allowed: [Role.OWNER, Role.ADMIN, Role.EMPLOYEE],
   },
   {
@@ -47,7 +47,7 @@ const ROUTES_WITH_ICONS = [
     icon: Building2,
     subroutes: [
       { title: 'Usuarios', url: '/usuarios' },
-      { title: 'Configuración', url: '/configuracion/coches' },
+      { title: 'Configuración', url: '/configuracion/vehiculos' },
     ],
     allowed: [Role.OWNER],
   },
@@ -58,14 +58,14 @@ const ROUTES_PATHNAMES: Record<string, string> = {
   '/balance': 'Balance',
   '/balance/transacciones': 'Balance',
   '/balance/autorizaciones': 'Balance',
-  '/coches': 'Coches',
+  '/vehiculos': 'Vehículos',
   '/conductores': 'Conductores',
   '/socios': 'Socios',
   '/usuarios': 'Usuarios',
-  '/configuracion/coches': 'Configuración',
+  '/configuracion/vehiculos': 'Configuración',
 };
 
-/** Exact match first, then the longest registered prefix (so `/coches/ABC-1/editar` resolves to "Coches"). */
+/** Exact match first, then the longest registered prefix (so `/vehiculos/ABC-1/editar` resolves to "Vehículos"). */
 const getRouteTitle = (pathname: string): string => {
   if (ROUTES_PATHNAMES[pathname]) return ROUTES_PATHNAMES[pathname];
 

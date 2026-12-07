@@ -29,7 +29,7 @@ type VehicleActionsMenuProps = {
   triggerClassName?: string;
 };
 
-export const ARCHIVE_REQUIRES_INACTIVE = 'Solo se pueden archivar coches inactivos. Cambia su estado primero.';
+export const ARCHIVE_REQUIRES_INACTIVE = 'Solo se pueden archivar vehículos inactivos. Cambia su estado primero.';
 
 /** 3-dot menu (Editar / Archivar·Desarchivar). Hidden for EMPLOYEE (read-only). */
 const VehicleActionsMenu = ({
@@ -60,7 +60,7 @@ const VehicleActionsMenu = ({
 
     setConfirmOpen(false);
     ToastService.success(
-      action === 'archive' ? 'Coche archivado' : 'Coche desarchivado',
+      action === 'archive' ? 'Vehículo archivado' : 'Vehículo desarchivado',
       action === 'archive' ? `${vehicleName} se archivó correctamente.` : `${vehicleName} volvió al listado.`,
     );
     onChanged?.();
@@ -82,7 +82,7 @@ const VehicleActionsMenu = ({
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end">
           <DropdownMenuItem asChild className="cursor-pointer">
-            <Link href={`/coches/${encodeURIComponent(vehicleId)}/editar`}>
+            <Link href={`/vehiculos/${encodeURIComponent(vehicleId)}/editar`}>
               <Pencil /> Editar
             </Link>
           </DropdownMenuItem>
@@ -109,7 +109,7 @@ const VehicleActionsMenu = ({
       <ArchiveDialog
         open={confirmOpen}
         onOpenChange={setConfirmOpen}
-        entityLabel="coche"
+        entityLabel="vehículo"
         entityName={vehicleName}
         isArchiving={isBusy}
         onConfirm={() => void run('archive')}
