@@ -80,7 +80,7 @@ const VehicleDetailActions = ({
             type="button"
             variant="outline"
             size="icon"
-            aria-label="Acciones del coche"
+            aria-label="Acciones del vehículo"
             disabled={isBusy}
             className="cursor-pointer"
           >
@@ -89,14 +89,14 @@ const VehicleDetailActions = ({
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-52">
           <DropdownMenuItem asChild className="cursor-pointer">
-            <Link href={`/coches/${encodeURIComponent(vehicleId)}/editar`}>
+            <Link href={`/vehiculos/${encodeURIComponent(vehicleId)}/editar`}>
               <Pencil /> Editar
             </Link>
           </DropdownMenuItem>
 
           {statusLocked && !archived && (
             <DropdownMenuItem asChild className="text-warning-700 focus:text-warning-700 cursor-pointer">
-              <Link href={`/coches/${encodeURIComponent(vehicleId)}/editar?paso=documentos`}>
+              <Link href={`/vehiculos/${encodeURIComponent(vehicleId)}/editar?paso=documentos`}>
                 <FileWarning className="text-warning-700" /> Completar documentos ({missingDocuments.length})
               </Link>
             </DropdownMenuItem>
@@ -111,7 +111,7 @@ const VehicleDetailActions = ({
                 onSelect={() =>
                   void runAction(
                     () => unarchiveVehicleAction(vehicleId),
-                    'Coche desarchivado',
+                    'Vehículo desarchivado',
                     `${vehicleName} volvió al listado.`,
                   )
                 }
@@ -144,13 +144,13 @@ const VehicleDetailActions = ({
       <ArchiveDialog
         open={archiveOpen}
         onOpenChange={setArchiveOpen}
-        entityLabel="coche"
+        entityLabel="vehículo"
         entityName={vehicleName}
         isArchiving={isBusy}
         onConfirm={() =>
           void runAction(
             () => archiveVehicleAction(vehicleId),
-            'Coche archivado',
+            'Vehículo archivado',
             `${vehicleName} se archivó correctamente.`,
           )
         }

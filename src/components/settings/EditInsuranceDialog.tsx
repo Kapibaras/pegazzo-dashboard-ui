@@ -72,7 +72,7 @@ const EditInsuranceDialog = ({ insurance, onClose }: EditInsuranceDialogProps) =
           <DialogHeader>
             <DialogTitle>Editar aseguradora</DialogTitle>
             <DialogDescription>
-              Los coches que ya la tienen asignada verán el cambio de nombre y teléfonos.
+              Los vehículos que ya la tienen asignada verán el cambio de nombre y teléfonos.
             </DialogDescription>
           </DialogHeader>
 

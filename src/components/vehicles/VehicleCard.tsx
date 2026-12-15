@@ -24,7 +24,7 @@ const VehicleCard = ({ vehicle, archived = false, onChanged }: VehicleCardProps)
       )}
     >
       <Link
-        href={`/coches/${encodeURIComponent(vehicle.id)}`}
+        href={`/vehiculos/${encodeURIComponent(vehicle.id)}`}
         aria-label={`Ver detalle de ${title}`}
         className="focus-visible:ring-primary-700 block cursor-pointer outline-none focus-visible:ring-2 focus-visible:ring-inset"
       >

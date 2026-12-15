@@ -62,8 +62,8 @@ const VehicleDetail = ({ vehicle }: { vehicle: VehicleDetailData }) => {
     <article className="flex flex-col gap-6">
       <header className="flex flex-col gap-4">
         <nav aria-label="Ruta de navegación" className="typo-sm-text text-carbon-300 flex items-center gap-1.5">
-          <Link href="/coches" className="hover:text-primary-800 hover:underline">
-            Coches
+          <Link href="/vehiculos" className="hover:text-primary-800 hover:underline">
+            Vehículos
           </Link>
           <ChevronRight className="size-3.5" aria-hidden />
           <span className="text-carbon-500 font-medium" aria-current="page">
@@ -110,11 +110,11 @@ const VehicleDetail = ({ vehicle }: { vehicle: VehicleDetailData }) => {
             <FileWarning className="text-warning-700 size-5 shrink-0" aria-hidden />
             <p className="min-w-0 flex-1">
               <strong>Documentación incompleta.</strong> Faltan: {missingDocuments.map(getDocumentTypeLabel).join(', ')}
-              . Mientras tanto no se puede cambiar el estado del coche.
+              . Mientras tanto no se puede cambiar el estado del vehículo.
             </p>
             <CanManage>
               <Link
-                href={`/coches/${encodeURIComponent(vehicle.id)}/editar?paso=documentos`}
+                href={`/vehiculos/${encodeURIComponent(vehicle.id)}/editar?paso=documentos`}
                 className="text-warning-800 font-semibold underline underline-offset-2 hover:no-underline"
               >
                 Completar documentos
@@ -225,7 +225,7 @@ const VehicleDetail = ({ vehicle }: { vehicle: VehicleDetailData }) => {
           }
           rows={
             vehicle.isFinancedLiquidated
-              ? [{ label: 'Situación', value: 'El coche está liquidado.' }]
+              ? [{ label: 'Situación', value: 'El vehículo está liquidado.' }]
               : [
                   { label: 'Agencia', value: vehicle.financingAgency },
                   { label: 'Fecha de compra', value: formatDate(vehicle.financingPurchaseDate), mono: true },
@@ -309,7 +309,7 @@ const VehicleDetail = ({ vehicle }: { vehicle: VehicleDetailData }) => {
           ))}
           <CanManage>
             <Link
-              href={`/coches/${encodeURIComponent(vehicle.id)}/editar`}
+              href={`/vehiculos/${encodeURIComponent(vehicle.id)}/editar`}
               className="typo-sm-text border-surface-700/60 text-carbon-300 hover:border-primary-700 hover:text-primary-800 hover:bg-primary-50 flex h-[100px] w-[140px] cursor-pointer flex-col items-center justify-center gap-1 rounded-lg border-2 border-dashed transition-colors"
             >
               {photos.length === 0 ? (

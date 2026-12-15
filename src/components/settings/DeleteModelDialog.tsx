@@ -52,7 +52,7 @@ const DeleteModelDialog = ({ target, onClose }: DeleteModelDialogProps) => {
           <AlertDialogTitle className="typo-subtitle text-carbon-500">¿Eliminar del catálogo?</AlertDialogTitle>
           <AlertDialogDescription className="typo-text text-carbon-300">
             Se quitará <span className="font-semibold">{target ? `${target.make} ${target.model}` : ''}</span> de las
-            opciones al registrar un coche. Los coches que ya tienen este modelo conservan sus datos.
+            opciones al registrar un vehículo. Los vehículos que ya tienen este modelo conservan sus datos.
             {target?.isLastOfMake && (
               <>
                 {' '}

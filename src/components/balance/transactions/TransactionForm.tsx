@@ -412,7 +412,7 @@ const TransactionForm = ({
 
           <div className="gap-1 space-y-1 md:mt-3 md:mb-3">
             <div className="flex items-center gap-2">
-              <span className="typo-subtitle text-carbon-500">Coche</span>
+              <span className="typo-subtitle text-carbon-500">Vehículo</span>
               <Badge className="typo-caption bg-warning-100 text-warning-700 hover:bg-warning-100 self-center">
                 🚧 En desarrollo
               </Badge>

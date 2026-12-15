@@ -23,7 +23,7 @@ const AssociateStep = ({ form, catalogs }: AssociateStepProps) => {
     <div className="flex flex-col gap-5">
       <StepCard
         title="Socio"
-        description="El socio que aporta el coche. Es obligatorio porque el folio interno depende de él."
+        description="El socio que aporta el vehículo. Es obligatorio porque el folio interno depende de él."
       >
         <FormField
           control={form.control}

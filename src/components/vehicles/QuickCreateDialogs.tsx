@@ -208,7 +208,7 @@ export const CreateInsuranceDialog = ({
     <QuickCreateDialog
       {...props}
       title="Agregar aseguradora"
-      description="Quedará disponible para este y los siguientes coches."
+      description="Quedará disponible para este y los siguientes vehículos."
       fields={[
         { name: 'name', label: 'Nombre', required: true, maxLength: 50, placeholder: 'Qualitas' },
         { name: 'phone', label: 'Teléfono', type: 'phone' },
@@ -241,7 +241,7 @@ export const CreateAssociateDialog = ({
     <QuickCreateDialog
       {...props}
       title="Registrar nuevo socio"
-      description="Las iniciales del nombre y apellidos se usan para armar el folio interno del coche."
+      description="Las iniciales del nombre y apellidos se usan para armar el folio interno del vehículo."
       fields={[
         { name: 'name', label: 'Nombre', required: true, maxLength: 50 },
         { name: 'paternal', label: 'Apellido paterno', required: true, maxLength: 50 },

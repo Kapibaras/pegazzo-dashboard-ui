@@ -12,8 +12,8 @@ export default async function updateVehicleStatusAction(id: string, status: Vehi
   return serverAction(async () => {
     const cookies = await getCookiesServer();
     const result = await new VehicleService(new ScopedAPIClient(cookies)).updateStatus(id, status);
-    revalidatePath('/coches');
-    revalidatePath(`/coches/${id}`);
+    revalidatePath('/vehiculos');
+    revalidatePath(`/vehiculos/${id}`);
     return { success: true as const, data: result };
   }, toActionError);
 }

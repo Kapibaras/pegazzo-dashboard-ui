@@ -10,11 +10,13 @@ const VehicleNotFound = () => (
         <CarFront className="text-primary-700 size-7" aria-hidden />
       </div>
       <div className="space-y-1">
-        <p className="typo-subtitle text-carbon-500">Coche no encontrado</p>
-        <p className="typo-sm-text text-carbon-300">Puede que el folio sea incorrecto o que el coche se haya eliminado.</p>
+        <p className="typo-subtitle text-carbon-500">Vehículo no encontrado</p>
+        <p className="typo-sm-text text-carbon-300">
+          Puede que el folio sea incorrecto o que el vehículo se haya eliminado.
+        </p>
       </div>
       <Button asChild className="bg-terciary-500 text-primary-100 hover:bg-primary-800 cursor-pointer">
-        <Link href="/coches">Volver al listado</Link>
+        <Link href="/vehiculos">Volver al listado</Link>
       </Button>
     </CardContent>
   </Card>

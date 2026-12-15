@@ -15,7 +15,7 @@ import {
 type ArchiveDialogProps = {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  /** Singular noun in lower case, e.g. "coche" or "conductor". */
+  /** Singular noun in lower case, e.g. "vehículo" or "conductor". */
   entityLabel: string;
   entityName: string;
   isArchiving: boolean;

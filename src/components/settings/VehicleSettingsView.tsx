@@ -76,9 +76,9 @@ const VehicleSettingsView = ({ groups, insurances, initialTab }: VehicleSettings
   return (
     <div className="flex flex-col gap-6">
       <div className="space-y-1">
-        <h1 className="typo-title text-carbon-500">Configuración de coches</h1>
+        <h1 className="typo-title text-carbon-500">Configuración de vehículos</h1>
         <p className="typo-text text-carbon-300">
-          Las opciones que aparecen al registrar un coche: marcas, modelos y aseguradoras.
+          Las opciones que aparecen al registrar un vehículo: marcas, modelos y aseguradoras.
         </p>
       </div>
 
@@ -96,7 +96,7 @@ const VehicleSettingsView = ({ groups, insurances, initialTab }: VehicleSettings
             value="aseguradoras"
             icon={ShieldCheck}
             title="Aseguradoras"
-            description="Contacto y coches asegurados"
+            description="Contacto y vehículos asegurados"
             count={insurances.length}
             active={tab === 'aseguradoras'}
           />

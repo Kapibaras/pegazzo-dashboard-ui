@@ -155,7 +155,7 @@ export const buildVehicleSchema = ({
       if (values.isFinancedLiquidated) return;
 
       const required: [keyof VehicleFormValues, string][] = [
-        ['financingAgency', 'La agencia es obligatoria si el coche no está liquidado.'],
+        ['financingAgency', 'La agencia es obligatoria si el vehículo no está liquidado.'],
         ['financingPurchaseDate', 'La fecha de compra es obligatoria.'],
         ['financingTermMonths', 'El plazo es obligatorio.'],
         ['financingRemainingAmount', 'El monto restante es obligatorio.'],

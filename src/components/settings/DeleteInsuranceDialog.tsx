@@ -37,7 +37,7 @@ const DeleteInsuranceDialog = ({ target, onClose }: DeleteInsuranceDialogProps) 
       return;
     }
 
-    ToastService.success('Aseguradora eliminada', `${target.name} ya no aparece al registrar un coche.`);
+    ToastService.success('Aseguradora eliminada', `${target.name} ya no aparece al registrar un vehículo.`);
     onClose();
   };
 
@@ -51,7 +51,7 @@ const DeleteInsuranceDialog = ({ target, onClose }: DeleteInsuranceDialogProps) 
           <AlertDialogTitle className="typo-subtitle text-carbon-500">¿Eliminar aseguradora?</AlertDialogTitle>
           <AlertDialogDescription className="typo-text text-carbon-300">
             Se quitará <span className="font-semibold">{target?.name ?? ''}</span> de las opciones al registrar un
-            coche. Esta acción no se puede deshacer.
+            vehículo. Esta acción no se puede deshacer.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>

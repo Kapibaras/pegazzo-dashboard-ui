@@ -53,7 +53,7 @@ const AssociatesView = ({ associates }: { associates: Associate[] }) => {
         <div className="space-y-1">
           <h1 className="typo-title text-carbon-500">Socios</h1>
           <p className="typo-text text-carbon-300">
-            Dueños de los coches de la flota y los coches que tienen asociados.
+            Dueños de los vehículos de la flota y los vehículos que tienen asociados.
           </p>
         </div>
         <Button onClick={() => setCreateOpen(true)} className={primaryButton()}>
@@ -72,16 +72,16 @@ const AssociatesView = ({ associates }: { associates: Associate[] }) => {
         />
         <StatCard
           icon={CarFront}
-          label="Coches asociados"
+          label="Vehículos asociados"
           value={totalCars}
           hint="entre todos los socios"
           chipClassName="bg-success-50 text-success-700"
         />
         <StatCard
           icon={UserRoundX}
-          label="Sin coches"
+          label="Sin vehículos"
           value={withoutCars}
-          hint={withoutCars === 0 ? 'todos tienen coches' : 'se pueden eliminar'}
+          hint={withoutCars === 0 ? 'todos tienen vehículos' : 'se pueden eliminar'}
           chipClassName="bg-warning-100 text-warning-700"
         />
       </div>
@@ -108,7 +108,7 @@ const AssociatesView = ({ associates }: { associates: Associate[] }) => {
               {total === 0 ? 'Aún no hay socios registrados' : 'No hay socios con esa búsqueda'}
             </p>
             <p className="typo-sm-text text-carbon-300">
-              {total === 0 ? 'Agrega el primero o créalo al registrar un coche.' : 'Prueba con otro nombre.'}
+              {total === 0 ? 'Agrega el primero o créalo al registrar un vehículo.' : 'Prueba con otro nombre.'}
             </p>
           </CardContent>
         </Card>
@@ -119,7 +119,7 @@ const AssociatesView = ({ associates }: { associates: Associate[] }) => {
               <TableRow className="hover:bg-transparent">
                 <TableHead className={HEAD_CLASS}>Socio</TableHead>
                 <TableHead className={cn(HEAD_CLASS, 'hidden md:table-cell')}>Teléfonos</TableHead>
-                <TableHead className={cn(HEAD_CLASS, 'text-right')}>Coches</TableHead>
+                <TableHead className={cn(HEAD_CLASS, 'text-right')}>Vehículos</TableHead>
                 <TableHead className="w-12 px-3">
                   <span className="sr-only">Ver detalle</span>
                 </TableHead>

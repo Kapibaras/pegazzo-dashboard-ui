@@ -42,7 +42,7 @@ const STATUS_TEXT: Record<SaveTaskStatus, string> = {
   error: 'Falló',
 };
 
-/** Overlay with the checklist of the save chain ("✓ Coche creado · ✗ Foto 2 falló — Reintentar"). Cannot be dismissed while running; once it stops with errors the user can close it and fix the form. */
+/** Overlay with the checklist of the save chain ("✓ Vehículo creado · ✗ Foto 2 falló — Reintentar"). Cannot be dismissed while running; once it stops with errors the user can close it and fix the form. */
 const SaveProgressDialog = ({
   open,
   title,

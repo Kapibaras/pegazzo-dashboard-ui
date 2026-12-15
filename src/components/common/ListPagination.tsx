@@ -12,7 +12,7 @@ type ListPaginationProps = {
   limit: number;
   /** Page sizes offered in the selector. */
   limitOptions: readonly number[];
-  /** Plural noun of the listed records, e.g. "coches". */
+  /** Plural noun of the listed records, e.g. "vehículos". */
   noun: string;
   onPageChange: (page: number) => void;
   onLimitChange: (limit: number) => void;

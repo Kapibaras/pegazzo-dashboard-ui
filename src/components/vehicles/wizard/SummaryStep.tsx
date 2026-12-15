@@ -37,7 +37,9 @@ const SummaryStep = ({
       role="note"
     >
       <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-      <p>Revisa los datos antes de crear el coche. Estos datos se contrastarán con los documentos que subas después.</p>
+      <p>
+        Revisa los datos antes de crear el vehículo. Estos datos se contrastarán con los documentos que subas después.
+      </p>
     </div>
 
     <StepCard

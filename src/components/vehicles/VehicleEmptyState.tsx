@@ -20,7 +20,7 @@ const VehicleEmptyState = ({ hasFilters, canCreate, onClearFilters }: VehicleEmp
         </div>
         <div className="space-y-1">
           <p className="typo-subtitle text-carbon-500">
-            {hasFilters ? 'No hay coches con esos filtros' : 'Aún no hay coches registrados'}
+            {hasFilters ? 'No hay vehículos con esos filtros' : 'Aún no hay vehículos registrados'}
           </p>
           <p className="typo-sm-text text-carbon-300">
             {hasFilters
@@ -37,7 +37,7 @@ const VehicleEmptyState = ({ hasFilters, canCreate, onClearFilters }: VehicleEmp
         ) : (
           canCreate && (
             <Button asChild className="bg-terciary-500 text-primary-100 hover:bg-primary-800 cursor-pointer">
-              <Link href="/coches/nuevo">Agregar coche</Link>
+              <Link href="/vehiculos/nuevo">Agregar vehículo</Link>
             </Button>
           )
         )}

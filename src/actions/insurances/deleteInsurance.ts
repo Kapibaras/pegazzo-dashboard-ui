@@ -11,7 +11,7 @@ export default async function deleteInsurance(id: number) {
   return serverAction(async () => {
     const cookies = await getCookiesServer();
     await new VehicleService(new ScopedAPIClient(cookies)).deleteInsurance(id);
-    revalidatePath('/configuracion/coches');
+    revalidatePath('/configuracion/vehiculos');
     return { success: true as const };
   }, toActionError);
 }

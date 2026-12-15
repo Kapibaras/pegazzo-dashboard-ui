@@ -80,7 +80,7 @@ const EditAssociateDialog = ({ open, onOpenChange, associate, onSaved }: EditAss
           <DialogHeader>
             <DialogTitle>Editar socio</DialogTitle>
             <DialogDescription>
-              Los cambios no alteran el folio de los coches que ya tiene registrados.
+              Los cambios no alteran el folio de los vehículos que ya tiene registrados.
             </DialogDescription>
           </DialogHeader>
 

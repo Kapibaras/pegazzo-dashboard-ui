@@ -20,7 +20,7 @@ const normalize = (text: string) =>
     .replace(/\p{Diacritic}/gu, '')
     .toLowerCase();
 
-const carsLabel = (count: number) => `${count} ${count === 1 ? 'coche' : 'coches'}`;
+const carsLabel = (count: number) => `${count} ${count === 1 ? 'vehículo' : 'vehículos'}`;
 
 /**
  * Insurer management. Data comes from the server page; search runs locally, edit/delete go through server actions that
@@ -54,7 +54,7 @@ const InsurancesPanel = ({ insurances }: { insurances: Insurance[] }) => {
         />
         <StatCard
           icon={CarFront}
-          label="Coches asegurados"
+          label="Vehículos asegurados"
           value={insuredCars}
           chipClassName="bg-success-50 text-success-700"
         />
@@ -133,7 +133,7 @@ const InsurancesPanel = ({ insurances }: { insurances: Insurance[] }) => {
                     </Button>
                     <span
                       title={
-                        count > 0 ? 'Tiene coches asignados: cambia su aseguradora para poder eliminarla' : undefined
+                        count > 0 ? 'Tiene vehículos asignados: cambia su aseguradora para poder eliminarla' : undefined
                       }
                     >
                       <Button

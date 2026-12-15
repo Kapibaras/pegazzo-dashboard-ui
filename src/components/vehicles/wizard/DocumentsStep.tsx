@@ -43,8 +43,8 @@ const DocumentsStep = ({
         <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
         <p>
           {isLiquidated
-            ? 'El coche está liquidado: se pide la factura de compra y no hace falta el contrato de crédito ni la tabla de amortización.'
-            : 'El coche no está liquidado: se piden el contrato de crédito y la tabla de amortización.'}{' '}
+            ? 'El vehículo está liquidado: se pide la factura de compra y no hace falta el contrato de crédito ni la tabla de amortización.'
+            : 'El vehículo no está liquidado: se piden el contrato de crédito y la tabla de amortización.'}{' '}
           Todos los documentos de la lista son obligatorios y cada archivo se sube en cuanto lo seleccionas. Si subiste
           uno por error, usa <strong>Reemplazar</strong>.
         </p>
@@ -87,7 +87,7 @@ const DocumentsStep = ({
       {others.length > 0 && (
         <StepCard
           title="Otros documentos cargados"
-          description="Ya estaban en el coche y no se piden en su situación actual."
+          description="Ya estaban en el vehículo y no se piden en su situación actual."
         >
           <ul className="divide-surface-600/60 divide-y">
             {others.map((doc) => (

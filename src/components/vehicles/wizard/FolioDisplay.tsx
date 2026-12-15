@@ -10,14 +10,14 @@ const SEGMENTS = [
     className: 'bg-primary-100 text-primary-900',
   },
   { key: 'associate', label: 'Socio', hint: 'Iniciales del socio', className: 'bg-success-50 text-success-700' },
-  { key: 'car', label: 'Coche', hint: 'Abreviatura del modelo', className: 'bg-warning-100 text-warning-700' },
+  { key: 'car', label: 'Vehículo', hint: 'Abreviatura del modelo', className: 'bg-warning-100 text-warning-700' },
   {
     key: 'transmission',
     label: 'Transmisión',
     hint: 'TM manual · TA automática',
     className: 'bg-secondary-50 text-carbon-400',
   },
-  { key: 'consecutive', label: 'Consecutivo', hint: 'Coches de ese socio', className: 'bg-error-50 text-error-700' },
+  { key: 'consecutive', label: 'Consecutivo', hint: 'Vehículos de ese socio', className: 'bg-error-50 text-error-700' },
 ] as const;
 
 /** The computed folio split into its colour-coded parts (read-only; it is never typed by the user). */

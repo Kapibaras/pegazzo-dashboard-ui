@@ -60,9 +60,9 @@ const VehicleStatusSelector = ({
   const onlyInactiveLeft = lockedByDocuments && status === 'INACTIVE';
   const disabled = archived || onlyInactiveLeft;
   const reason = archived
-    ? 'Desarchiva el coche para poder cambiar su estado'
+    ? 'Desarchiva el vehículo para poder cambiar su estado'
     : onlyInactiveLeft
-      ? 'Carga los documentos obligatorios para poder activar el coche'
+      ? 'Carga los documentos obligatorios para poder activar el vehículo'
       : undefined;
 
   const change = async (next: string) => {

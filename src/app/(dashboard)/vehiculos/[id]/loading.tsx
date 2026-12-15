@@ -1,7 +1,7 @@
 import { Skeleton } from '@/components/ui/skeleton';
 
 const Loading = () => (
-  <div className="flex flex-col gap-6" aria-busy="true" aria-label="Cargando coche">
+  <div className="flex flex-col gap-6" aria-busy="true" aria-label="Cargando vehículo">
     <div className="space-y-3">
       <Skeleton className="h-4 w-48" />
       <Skeleton className="h-9 w-72" />
