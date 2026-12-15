@@ -4,6 +4,7 @@ export { default as Container } from './Container';
 export { default as ErrorCard } from './ErrorCard';
 export { default as InfoCard } from './InfoCard';
 export { default as ListPagination } from './ListPagination';
+export { default as PasswordInput } from './PasswordInput';
 export { default as PhoneInput } from './PhoneInput';
 export { default as PhoneListField } from './PhoneListField';
 export { default as StatCard } from './StatCard';

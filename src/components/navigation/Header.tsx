@@ -17,7 +17,7 @@ const Header = () => {
       <Button
         variant="ghost"
         size="icon"
-        className="hover:bg-primary-200/20 md:focus-visible:border-1px md:focus-visible:ring-primary-100 mb-0.5 cursor-pointer border-none p-5.5 focus-visible:border-none focus-visible:ring-0 md:hidden md:focus-visible:ring-2"
+        className="hover:bg-primary-200/20 md:focus-visible:border-1px md:focus-visible:ring-primary-100 mb-0.5 cursor-pointer border-none p-5.5 focus-visible:border-none focus-visible:ring-0 md:focus-visible:ring-2 lg:hidden"
         onClick={toggleSidebar}
       >
         <PanelLeftOpen className="text-primary-100 size-7" />

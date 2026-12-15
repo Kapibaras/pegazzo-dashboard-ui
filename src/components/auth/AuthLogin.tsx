@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import PasswordInput from '@/components/common/PasswordInput';
 import { Button } from '@/components/ui/button';
 import { Field, FieldSet, FieldGroup, FieldLabel, FieldError } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
@@ -68,6 +69,7 @@ const AuthLogin = () => {
                 <Input
                   id="username"
                   name="username"
+                  autoComplete="username"
                   placeholder="Nombre de usuario"
                   aria-invalid={!!errors.username}
                   className="typo-text border-surface-700 bg-surface-400 flex items-center self-stretch rounded-md border px-4.5 py-5.5 shadow-sm placeholder:text-left focus:border-blue-600 focus:outline-none"
@@ -79,13 +81,12 @@ const AuthLogin = () => {
                 <FieldLabel htmlFor="password" className="typo-label">
                   Contraseña
                 </FieldLabel>
-                <Input
+                <PasswordInput
                   id="password"
                   name="password"
-                  type="password"
+                  autoComplete="current-password"
                   placeholder="******"
                   aria-invalid={!!errors.password}
-                  className="typo-text border-surface-700 bg-surface-400 flex items-center self-stretch rounded-md border px-4.5 py-5.5 shadow-sm placeholder:text-left focus:border-blue-600 focus:outline-none"
                 />
                 {errors.password && <FieldError className="typo-sm-text">{errors.password}</FieldError>}
               </Field>

@@ -18,6 +18,7 @@ import {
 import { createUserAction, updateUserNamesAction, updateUserPasswordAction } from '@/actions/users';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import PasswordInput from '@/components/common/PasswordInput';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 
@@ -183,12 +184,7 @@ export function UserForm({ mode, onSuccess, userId, name, surnames }: UserFormPr
                 <FormItem className="mb-6 gap-2 md:mb-3">
                   <FormLabel className="typo-label text-carbon-500">Password</FormLabel>
                   <FormControl>
-                    <Input
-                      type="password"
-                      placeholder="******"
-                      {...field}
-                      className="typo-text border-surface-700 bg-surface-400 flex items-center self-stretch rounded-md border px-4.5 py-5.5 shadow-sm placeholder:text-left focus:border-blue-600 focus:outline-none"
-                    />
+                    <PasswordInput autoComplete="new-password" placeholder="******" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -204,12 +200,7 @@ export function UserForm({ mode, onSuccess, userId, name, surnames }: UserFormPr
                 <FormItem className="mb-6 gap-2 md:mb-3">
                   <FormLabel className="typo-label text-carbon-500">Repetir Contraseña</FormLabel>
                   <FormControl>
-                    <Input
-                      type="password"
-                      placeholder="******"
-                      {...field}
-                      className="typo-text border-surface-700 bg-surface-400 flex items-center self-stretch rounded-md border px-4.5 py-5.5 shadow-sm placeholder:text-left focus:border-blue-600 focus:outline-none"
-                    />
+                    <PasswordInput autoComplete="new-password" placeholder="******" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
