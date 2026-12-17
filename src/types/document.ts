@@ -18,6 +18,7 @@ export type ImageEntityType = 'car_agency_image' | 'car_photo' | 'driver_photo';
 export type UploadUrlRequest = {
   filename: string;
   content_type: string;
+  size: number;
   entity_type: DocumentEntityType;
   entity_id: string;
 };
@@ -46,6 +47,7 @@ export type DocumentRecord = {
 export type ImageUploadUrlRequest = {
   filename: string;
   content_type: string;
+  size: number;
   entity_type: ImageEntityType;
   entity_id: string;
 };
