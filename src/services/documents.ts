@@ -66,6 +66,7 @@ export default class DocumentService extends AbstractAPIService {
     const { upload_url, key } = await this.requestUploadUrl({
       filename: file.name,
       content_type: file.type,
+      size: file.size,
       entity_type: entityType,
       entity_id: entityId,
     });

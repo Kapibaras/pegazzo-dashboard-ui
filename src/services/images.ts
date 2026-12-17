@@ -33,6 +33,7 @@ export default class ImageService extends AbstractAPIService {
     const { upload_url, public_url } = await this.requestUploadUrl({
       filename: file.name,
       content_type: file.type,
+      size: file.size,
       entity_type: entityType,
       entity_id: entityId,
     });
